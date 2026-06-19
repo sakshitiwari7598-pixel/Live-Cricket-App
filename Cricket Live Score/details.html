@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Match Details</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">C</div>
+        <div>
+          <h1>Match Details</h1>
+          <p id="detailSubtitle">Loading match information...</p>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <a class="back-btn" href="index.html">← Matches</a>
+        <a class="back-btn" id="scorecardLink" href="#">Scorecard →</a>
+      </div>
+    </header>
+
+    <section class="detail-hero panel">
+      <div class="live-pill"><span class="live-dot"></span> MATCH DETAILS</div>
+      <h2 id="matchTitle">Loading...</h2>
+      <p id="matchMeta">Please wait while match data loads.</p>
+    </section>
+
+    <section class="detail-grid">
+      <div class="panel detail-card">
+        <div class="detail-label">Team 1</div>
+        <div class="detail-value" id="team1">--</div>
+        <div class="detail-score" id="team1Score">--</div>
+      </div>
+
+      <div class="panel detail-card">
+        <div class="detail-label">Team 2</div>
+        <div class="detail-value" id="team2">--</div>
+        <div class="detail-score" id="team2Score">--</div>
+      </div>
+
+      <div class="panel detail-card">
+        <div class="detail-label">Match Status</div>
+        <div class="detail-value" id="status">--</div>
+      </div>
+
+      <div class="panel detail-card">
+        <div class="detail-label">Match Type</div>
+        <div class="detail-value" id="matchType">--</div>
+      </div>
+
+      <div class="panel detail-card">
+        <div class="detail-label">Date & Time</div>
+        <div class="detail-value" id="dateTime">--</div>
+      </div>
+
+      <div class="panel detail-card">
+        <div class="detail-label">Venue</div>
+        <div class="detail-value" id="venue">--</div>
+      </div>
+    </section>
+
+    <div class="error" id="errorBox"></div>
+  </div>
+
+  <script src="details.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scorecard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">C</div>
+        <div>
+          <h1>Scorecard</h1>
+          <p id="scorecardSubtitle">Batting and bowling stats</p>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <a class="back-btn" href="index.html">← Matches</a>
+        <a class="back-btn" href="details.html" id="detailsLink">← Details</a>
+      </div>
+    </header>
+
+    <section class="detail-hero panel">
+      <div class="live-pill"><span class="live-dot"></span> PLAYER SCORECARD</div>
+      <h2 id="scorecardTitle">Loading scorecard...</h2>
+      <p id="scorecardMeta">Player stats will appear here.</p>
+    </section>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="batting">Batting</button>
+      <button class="tab-btn" data-tab="bowling">Bowling</button>
+      <button class="tab-btn" data-tab="extras">Extras</button>
+    </div>
+
+    <section class="scorecard-grid">
+      <div class="panel stat-panel">
+        <h3>Batting Scorecard</h3>
+        <div id="battingList" class="list-wrap"></div>
+      </div>
+
+      <div class="panel stat-panel">
+        <h3>Bowling Scorecard</h3>
+        <div id="bowlingList" class="list-wrap"></div>
+      </div>
+
+      <div class="panel stat-panel full">
+        <h3>Match Summary</h3>
+        <div id="extrasBox" class="summary-box"></div>
+      </div>
+    </section>
+
+    <div class="error" id="errorBox"></div>
+  </div>
+
+  <script src="scorecard.js"></script>
+</body>
+</html>

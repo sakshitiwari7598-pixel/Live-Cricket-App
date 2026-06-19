@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cricket Live</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">C</div>
+        <div>
+          <h1>Cricket Live</h1>
+          <p>Live matches and player scorecards</p>
+        </div>
+      </div>
+
+      <div class="searchbar">
+        <input id="searchInput" type="text" placeholder="Search team or match..." />
+        <button id="searchBtn">Search</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="panel hero-main">
+        <div class="live-pill"><span class="live-dot"></span> LIVE MATCH CENTER</div>
+        <div>
+          <h2>Follow every ball in real time.</h2>
+          <p>Open a match to see details, then view the full batting and bowling scorecard.</p>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="panel mini">
+          <div class="label">Live Matches</div>
+          <div class="value" id="liveCount">0</div>
+          <div class="sub">Auto refreshed</div>
+        </div>
+        <div class="panel mini">
+          <div class="label">Last Refresh</div>
+          <div class="value" id="lastRefresh">--</div>
+          <div class="sub">Every 30 seconds</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h3>Live Scores</h3>
+      <span id="apiLabel">CricAPI</span>
+    </div>
+
+    <div class="status" id="status">Loading matches...</div>
+    <div class="error" id="errorBox"></div>
+
+    <section class="matches" id="matches">
+      <div class="loading">Fetching live cricket data...</div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
